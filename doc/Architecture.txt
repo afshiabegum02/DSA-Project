@@ -1,0 +1,18 @@
+LIFE LINK – PROJECT ARCHITECTURE
+
+1. Main.java: Application entry point. Initializes storage, performs administrator login, and creates the application services.
+2. ui.ConsoleMenu: Displays the menu, reads user input, and calls the appropriate service methods.
+3. model package: Contains Donor, BloodRequest, and BloodGroup domain classes.
+4. service.AuthService: Checks the demonstration administrator credentials.
+5. service.DonorService: Registers donors and searches donor records.
+6. service.InventoryService: Adds stock, checks availability, and deducts stock when a request is fulfilled.
+7. service.RequestService: Creates requests and manages pending, approved, rejected, and fulfilled statuses.
+8. storage.FileStorage: Reads and writes donor, inventory, and request records in CSV files under data/.
+
+FLOW:
+Administrator -> Main/Login -> ConsoleMenu -> Service Layer -> Model/Data -> FileStorage -> CSV files.
+
+BLOOD REQUEST FLOW:
+Create request (PENDING) -> Check inventory during approval -> APPROVED or REJECTED -> Fulfil approved request -> Deduct inventory -> FULFILLED.
+
+The inventory is deducted only at fulfilment, not at request creation or approval.

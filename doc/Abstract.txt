@@ -1,0 +1,13 @@
+LIFE LINK – BLOOD BANK INVENTORY MANAGEMENT SYSTEM
+
+ABSTRACT
+
+Life Link is a Java-based Blood Bank Inventory Management System developed to organize the management of donor information, blood stock, and blood requests. Manual record keeping can make it difficult to track available blood units and process requests accurately. This project provides a centralized, menu-driven application for maintaining donor records, monitoring blood-group-wise inventory, and recording requests from hospitals or patients.
+
+The system includes administrator login, donor registration and search, blood stock updates, request creation, request approval or rejection, and fulfilment of approved requests. When an approved request is fulfilled, the corresponding inventory quantity is reduced and the request status is updated. Records are stored locally in CSV files so that information remains available after the application is closed and restarted.
+
+The project is implemented using Java and object-oriented programming concepts. Its modular structure separates model classes, service logic, file storage, and the console user interface. The objective is to demonstrate an organized and maintainable approach to blood bank inventory management.
+
+TECHNOLOGIES: Java 17, Object-Oriented Programming, CSV file storage, Git and GitHub.
+
+NOTE: This is an academic inventory-management prototype. It does not determine clinical blood compatibility, donor eligibility, infectious-disease screening, component suitability, or expiry-based release. Real blood collection and issue decisions must be performed by authorized blood-bank professionals under applicable standards.
